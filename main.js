@@ -48,7 +48,7 @@ document.addEventListener('DOMContentLoaded', () => {
         showScanning(); // NEW: banner visible as soon as AR opens, until the image is found
 
         const mindarThree = new window.MINDAR.IMAGE.MindARThree({
-            imageTargetSrc: './assets/a/card.mind',
+            imageTargetSrc: './assets/a/cards.mind',
             container: container,
             uiScanning: "#scanning",
             uiLoading: "no",
